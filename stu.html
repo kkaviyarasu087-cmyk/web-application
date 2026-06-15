@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Admission Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: rgb(219, 21, 21);
+        }
+
+        .form-box {
+            width: 300px;
+            background-color: white;
+            padding: 15px;
+            margin: 50px auto;
+            border-radius: 5px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            padding: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 8px;
+            background-color: rgb(227, 119, 10);
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-box">
+        <h3>College Admission Form</h3>
+
+        <form>
+            Name:
+            <input type="text" required>
+
+            Email:
+            <input type="email" required>
+
+            Phone:
+            <input type="tel" required>
+
+            Gender:
+            <input type="radio" name="g"> Male
+            <input type="radio" name="g"> Female
+            <br><br>
+
+            Course:
+            <select>
+                <option>BCA</option>
+                <option>B.Com</option>
+                <option>B.Sc</option>
+            </select>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Portfolio</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            margin: 0;
+            background-color: #ebe9e9;
+        }
+
+        header{
+            background: linear-gradient(45deg, black, gray);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header button{
+            padding: 8px 15px;
+            border: none;
+            background: cyan;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        header button:hover{
+            background: yellow;
+        }
+
+        nav{
+            background-color: #444;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a{
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover{
+            color: cyan;
+            font-size: 18px;
+        }
+
+        .container{
+            padding: 20px;
+        }
+
+        .box{
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 5px gray;
+            transition: 0.4s;
+        }
+
+        .box:hover{
+            transform: scale(1.05);
+            box-shadow: 0px 0px 15px black;
+        }
+
+        .contact-btn{
+            padding: 8px 15px;
+            background: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .contact-btn:hover{
+            background: green;
+        }
+
+        footer{
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Portfolio</h1>
+    <p>Welcome to my personal website</p>
+</header>
+<nav>
+    <a href="#Home">Home</a>
+    <a href="#About">About</a>
+    <a href="#Skills">Skills</a>
+    <a href="#Contact">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="box" id="Home">
+        <h2>Home</h2>
+        <p>Hello! This is Hari portfolio website.</p>
+    </div>
+
+    <div class="box" id="About">
+        <h2>About Me</h2>
+        <p>My name is Hari Krishnan. I am MCA student. I like web development.</p>
+    </div>
+
+    <div class="box" id="Skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Python</li>
+            <li>C Programming</li>
+        </ul>
+    </div>
+
+    <div class="box" id="Contact">
+        <h2>Contact</h2>
+        <p>Email : kavi@gmail.com</p>
+        <p>Phone : 9876543210</p>
+    </div>
+
+</div>
+
+</body>
+</html>
